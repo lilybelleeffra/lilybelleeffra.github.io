@@ -137,29 +137,42 @@ a:hover {
     max-width: 100%;   
  }
 
+ .contact-container {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(20, 255, 79);
+    width: 100%;
+    max-width: 60%;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+ }
+
+ .contact-container div {
+   margin: 10px;
+   padding: 20px;
+ }
+
+
  .contact-links {
-   position:relative;
-   left: 27%;
-   bottom: 10%;
+   
+ }
+
+ .contact-image {
+    
+    
  }
 
  .contact-image img{
-    width: 25%;
-    height: auto;
-    position: relative;
-    left: 48%;
-    bottom: 10%;
- } 
+    max-width: 25%;
+    display: inline-block;
+    vertical-align: middle;
+
+ }
 
  .about-text {
-    padding: 2%;
-    text-align: justify;
-    letter-spacing: 1.5px;
-    width: 51%;
-    position: relative;
-    left: 310px;
-    right: 300px;
-    bottom: 190px;
+    max-width: 60%;
+    
  }
 
  .youtube-video {
