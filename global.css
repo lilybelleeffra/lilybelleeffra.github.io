@@ -80,7 +80,7 @@ a:hover {
 .home-nav {
     max-width: 100%;
     overflow: hidden;
-    background-color:rgb(255, 255, 255)
+    background-color:rgb(227, 251, 45)
 }
 
 .home-nav a { 
@@ -94,6 +94,7 @@ a:hover {
     width: 100%;
     overflow: hidden;
     font-size: 3vw;
+    background-color: aqua;
 }
 
 .left-nav a{
@@ -114,6 +115,7 @@ a:hover {
     margin-right:7%;
     /* margin-top: 1%; */
     /* margin-bottom: 1%; */
+    background-color: darkorchid;
  }
 
  .center-gallery img {
@@ -187,11 +189,11 @@ a:hover {
     left: 155px;
     padding-bottom: 1%;
     line-height: 20px;
+    background-color: lavender;
  }
 
  .italics {
     font-style: italic;
-   
     font-size: 20px;
  }
 
@@ -202,6 +204,7 @@ a:hover {
     width: 75%;
     position: relative;
     left: 155px; 
+    background-color: deepskyblue;
  }
 
  .music-pic {
@@ -226,6 +229,7 @@ a:hover {
     margin-left: 150px;
     margin-right:150px;
     margin-top: 50px;
+    background-color: wheat;
  }
 
  .index-gallery img {
