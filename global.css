@@ -44,11 +44,21 @@ a:hover {
 
 /* text css */
 .header{
-    padding: 1%;
+    padding: 0;
+    margin: 0;
     text-align: center;
-    background: #ffffff;
+    background: #ec1717;
     color: rgb(0, 0, 0); 
     max-width: 100%;
+}
+
+.header h1 {
+    font-size: 8vw;
+    padding: 0;
+}
+.header h2 {
+    font-size: 5vw;
+    padding: 1%;
 }
 
 .header-ally{
@@ -58,25 +68,13 @@ a:hover {
     color: rgb(0, 0, 0); 
     width: 100%;
 }
-
 .header-ally h1 {
     font-size: 5vw;
-    padding: 2%;
+    padding: 0;
 }
-
 .header-ally h2 {
  font-size: 2vw;
- padding: 1%;
-}
-
-.header h1 {
-    font-size: 8vw;
-    padding: 3%;
-}
-
-.header h2 {
-    font-size: 5vw;
-    padding: 3%;
+ padding: 0;
 }
 
 .home-nav {
@@ -124,12 +122,10 @@ a:hover {
     object-fit: cover;
  }
 
-
  img.four-grid-cells {
     grid-row: span 2 / auto;
     grid-column: span 2 / auto;
  }
-
 
  .video {
     padding: 40% 0 0 0;
@@ -137,37 +133,34 @@ a:hover {
     max-width: 100%;   
  }
 
+
+/* about + contact  */
+
+.contact-parent {
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    background-color: coral;
+}
+
  .contact-container {
     display: flex;
-    flex-direction: column;
+    flex-flow: row wrap;
     background-color: rgb(20, 255, 79);
-    width: 100%;
-    max-width: 60%;
-    justify-content: center;
-    align-items: center;
-    margin: 0;
+    width: 60%;
+    align-items: flex-start;
  }
 
- .contact-container div {
-   margin: 10px;
-   padding: 20px;
+ .contact-item {
+   margin-top: 1vh;
+   margin: 0.5%;
+   padding: 0.5%;
+   background-color: gold; 
+   align-items: flex-start;
  }
 
-
- .contact-links {
-   
- }
-
- .contact-image {
-    
-    
- }
-
- .contact-image img{
-    max-width: 25%;
-    display: inline-block;
-    vertical-align: middle;
-
+ .contact-img img{
+    max-width: 50vh;
  }
 
  .about-text {
